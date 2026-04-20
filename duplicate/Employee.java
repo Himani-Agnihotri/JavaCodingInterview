@@ -1,9 +1,9 @@
-package Statistics;
+package duplicate;
 
 public class Employee {
 
-    String age;
-    String name;
+    public String age;
+    public String name;
 
     public Employee(String age, String name) {
         this.age = age;
